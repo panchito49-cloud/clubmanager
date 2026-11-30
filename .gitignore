@@ -43,3 +43,13 @@ next-env.d.ts
 # ClubManager local data
 /.data/
 
+
+# Local Netlify folder
+.netlify
+
+# Sensitive credentials, tokens and internal handovers
+Claves.txt
+HANDOVER_CODEX_CLUBMANAGER*
+Prueba CyberSeguridad*
+*.bat
+
